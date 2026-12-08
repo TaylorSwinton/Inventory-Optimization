@@ -1,0 +1,16 @@
+branch_id	branch_name	region
+BRN-001	Atlanta Distribution Center	Southeast
+BRN-002	Charlotte Regional Hub	Southeast
+BRN-003	Orlando Fulfillment Center	Southeast
+BRN-004	Newark Metro Warehouse	Northeast
+BRN-005	Boston Logistics Hub	Northeast
+BRN-006	Philadelphia Supply Depot	Northeast
+BRN-007	Chicago Central Hub	Midwest
+BRN-008	Columbus Distribution Center	Midwest
+BRN-009	Minneapolis Regional Warehouse	Midwest
+BRN-010	Dallas Freight & Fulfillment	Southwest
+BRN-011	Phoenix Desert Hub	Southwest
+BRN-012	Houston Gulf Logistics	Southwest
+BRN-013	Los Angeles Pacific Hub	West
+BRN-014	Seattle Northwest Depot	West
+BRN-015	Denver Mountain Warehouse	West

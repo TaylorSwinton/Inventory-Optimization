@@ -1,0 +1,501 @@
+"Product ID	Product Name	Category	Unit Cost	Unit Price	Vendor ID"					
+"PRD-0001	Pro HDMI Cable	Electronics	91.05	141.87	VND-005"					
+"PRD-0002	Prime Stapler Heavy Duty	Office Supplies	26.31	47.71	VND-019"					
+"PRD-0003	Essential Salad Spinner	Home & Kitchen	7.09	10.89	VND-017"					
+"PRD-0004	Pro Rain Poncho	Apparel	39.11	76.6	VND-023"					
+"PRD-0005	Series II First Aid Kit Compact	Sports & Outdoors	24.19	44.77	VND-026"					
+"PRD-0006	Flex Wireless Mouse	Electronics	98.25	190.94	VND-011"					
+"PRD-0007	Deluxe Whiteboard Eraser	Office Supplies	8.71	17.41	VND-004"					
+"PRD-0008	Max Nonstick Frying Pan 10-Inch	Home & Kitchen	11.77	24.37	VND-020"					
+"PRD-0009	Essential Polo Shirt Classic	Apparel	49.05	88.57	VND-030"					
+"PRD-0010	Ultra Portable Folding Chair	Sports & Outdoors	50.06	102.87	VND-020"					
+"PRD-0011	Travel Power Bank 20000mAh	Electronics	29.54	41.63	VND-022"					
+"PRD-0012	Flex Dry Erase Markers	Office Supplies	11.19	15.87	VND-008"					
+"PRD-0013	Max Silicone Spatula Set	Home & Kitchen	24.46	46.24	VND-012"					
+"PRD-0014	Plus Wool Winter Beanie	Apparel	26.96	51.75	VND-023"					
+"PRD-0015	Studio Dumbbell Pair 10lb	Sports & Outdoors	56.53	101.98	VND-008"					
+"PRD-0016	Advanced Bluetooth Speaker	Electronics	50.5	110.65	VND-021"					
+"PRD-0017	Classic File Storage Box	Office Supplies	24.43	50.48	VND-025"					
+"PRD-0018	Classic French Press Coffee Maker	Home & Kitchen	62.53	127.2	VND-013"					
+"PRD-0019	Ultra Polo Shirt Classic	Apparel	18.45	39.69	VND-029"					
+"PRD-0020	Eco Waterproof Dry Bag	Sports & Outdoors	58.12	98.01	VND-030"					
+"PRD-0021	Deluxe Gaming Mousepad	Electronics	37.67	58.75	VND-018"					
+"PRD-0022	Premium File Storage Box	Office Supplies	26.52	45.46	VND-019"					
+"PRD-0023	Plus Digital Meat Thermometer	Home & Kitchen	20.35	44.73	VND-017"					
+"PRD-0024	Ultra Flannel Button-Down Shirt	Apparel	50.59	105.33	VND-005"					
+"PRD-0025	Prime Insulated Cooler Bag	Sports & Outdoors	39.93	56.06	VND-013"					
+"PRD-0026	Advanced Ethernet Cable 25ft	Electronics	67.26	146.32	VND-028"					
+"PRD-0027	Prime Ballpoint Pens (12-Pack)	Office Supplies	25.64	49.47	VND-018"					
+"PRD-0028	Flex Microfiber Dish Towels	Home & Kitchen	49.87	72.05	VND-014"					
+"PRD-0029	Advanced Wool Winter Beanie	Apparel	6.19	12.16	VND-024"					
+"PRD-0030	Modern Hydration Backpack	Sports & Outdoors	66.43	118.35	VND-004"					
+"PRD-0031	Apex Smart Plug	Electronics	64.86	98.53	VND-012"					
+"PRD-0032	Ergonomic Binder Clips Assorted	Office Supplies	33.44	71.36	VND-030"					
+"PRD-0033	Studio Stainless Steel Water Bottle	Home & Kitchen	27.69	37.84	VND-030"					
+"PRD-0034	Everyday Ankle Boots	Apparel	20.13	31.3	VND-019"					
+"PRD-0035	Ultra Dumbbell Pair 10lb	Sports & Outdoors	64.09	130.98	VND-025"					
+"PRD-0036	Flex External DVD Drive	Electronics	22.09	42.21	VND-018"					
+"PRD-0037	Premium Binder Clips Assorted	Office Supplies	19.18	35.78	VND-007"					
+"PRD-0038	Flex Colander Stainless Steel	Home & Kitchen	56.1	85.33	VND-010"					
+"PRD-0039	Prime Canvas Sneakers	Apparel	44.34	76.37	VND-017"					
+"PRD-0040	Compact Basketball Official Size	Sports & Outdoors	26.34	36.99	VND-001"					
+"PRD-0041	Ergonomic SD Card 128GB	Electronics	33.77	51.91	VND-003"					
+"PRD-0042	Classic Sticky Notes Cube	Office Supplies	3.76	5.18	VND-011"					
+"PRD-0043	Modern Nonstick Frying Pan 10-Inch	Home & Kitchen	21.66	41.56	VND-007"					
+"PRD-0044	Deluxe Swim Trunks	Apparel	48.68	102.23	VND-019"					
+"PRD-0045	Classic Soccer Ball Size 5	Sports & Outdoors	68.2	138.88	VND-007"					
+"PRD-0046	Compact HDMI Cable	Electronics	81.81	135.08	VND-014"					
+"PRD-0047	Elite Scissors 8-Inch	Office Supplies	3.31	6.31	VND-021"					
+"PRD-0048	Essential Silicone Spatula Set	Home & Kitchen	33.18	54.36	VND-028"					
+"PRD-0049	Classic Athletic Running Socks	Apparel	17.3	31.24	VND-005"					
+"PRD-0050	Heavy-Duty Tennis Balls (3-Can)	Sports & Outdoors	28.73	44.89	VND-030"					
+"PRD-0051	Advanced USB-C Hub	Electronics	98.5	204.64	VND-004"					
+"PRD-0052	Apex Sticky Notes Cube	Office Supplies	34.98	72.08	VND-003"					
+"PRD-0053	Heavy-Duty Electric Kettle	Home & Kitchen	33.45	58.84	VND-028"					
+"PRD-0054	Essential Canvas Sneakers	Apparel	15.71	21.24	VND-013"					
+"PRD-0055	Advanced Hydration Backpack	Sports & Outdoors	29.25	56.81	VND-024"					
+"PRD-0056	Prime External DVD Drive	Electronics	88.46	131.06	VND-010"					
+"PRD-0057	Essential Manila Folders (100-Pack)	Office Supplies	20.9	37.85	VND-024"					
+"PRD-0058	Essential Cast Iron Skillet	Home & Kitchen	8.51	14.94	VND-030"					
+"PRD-0059	Heavy-Duty Puffer Vest	Apparel	9.36	16.68	VND-028"					
+"PRD-0060	Ultra Insulated Cooler Bag	Sports & Outdoors	53.41	102.76	VND-008"					
+"PRD-0061	Compact Surge Protector	Electronics	113.46	208.11	VND-019"					
+"PRD-0062	Essential Push Pins (200-Count)	Office Supplies	22.25	37.97	VND-019"					
+"PRD-0063	Modern Can Opener Manual	Home & Kitchen	27.15	42.67	VND-022"					
+"PRD-0064	Classic Leather Belt	Apparel	21.67	31.67	VND-021"					
+"PRD-0065	Advanced Bicycle Helmet	Sports & Outdoors	31.66	62.97	VND-003"					
+"PRD-0066	Advanced Wireless Mouse	Electronics	77.57	141.84	VND-004"					
+"PRD-0067	Ergonomic Legal Pad (6-Pack)	Office Supplies	8.64	13.61	VND-030"					
+"PRD-0068	Ultra Measuring Cups Set	Home & Kitchen	66.55	110.75	VND-006"					
+"PRD-0069	Ergonomic Cargo Shorts	Apparel	47.51	88.84	VND-026"					
+"PRD-0070	Pro Fitness Tracker Band	Sports & Outdoors	59.09	107.63	VND-030"					
+"PRD-0071	Deluxe HDMI Cable	Electronics	37.62	79.24	VND-024"					
+"PRD-0072	Deluxe File Storage Box	Office Supplies	10.62	19.8	VND-023"					
+"PRD-0073	Eco Cast Iron Skillet	Home & Kitchen	53.12	110.22	VND-017"					
+"PRD-0074	Premium Flannel Button-Down Shirt	Apparel	59.41	122.93	VND-003"					
+"PRD-0075	Premium Tennis Balls (3-Can)	Sports & Outdoors	10.44	17.05	VND-005"					
+"PRD-0076	Heavy-Duty Laptop Stand	Electronics	91.02	165.56	VND-014"					
+"PRD-0077	Pro File Storage Box	Office Supplies	5.25	11.3	VND-023"					
+"PRD-0078	Ergonomic Chef Knife 8-Inch	Home & Kitchen	7.52	12.51	VND-018"					
+"PRD-0079	Series II Canvas Baseball Cap	Apparel	13.52	21.79	VND-029"					
+"PRD-0080	Plus Resistance Bands Set	Sports & Outdoors	23.39	36.54	VND-004"					
+"PRD-0081	Flex Power Bank 20000mAh	Electronics	70.71	148.03	VND-020"					
+"PRD-0082	Classic Paper Clips (500-Count)	Office Supplies	30.46	66.4	VND-026"					
+"PRD-0083	Series II Bamboo Cutting Board	Home & Kitchen	6.74	13.32	VND-011"					
+"PRD-0084	Prime Thermal Base Layer Top	Apparel	56.98	116.19	VND-009"					
+"PRD-0085	Core Insulated Cooler Bag	Sports & Outdoors	15.43	32.27	VND-028"					
+"PRD-0086	Classic Monitor Arm	Electronics	30.35	64.67	VND-012"					
+"PRD-0087	Classic Desk Organizer	Office Supplies	8.97	17.14	VND-013"					
+"PRD-0088	Premium Cast Iron Skillet	Home & Kitchen	65.5	142.26	VND-009"					
+"PRD-0089	Apex Ankle Boots	Apparel	36.05	69.49	VND-027"					
+"PRD-0090	Lite First Aid Kit Compact	Sports & Outdoors	80.26	116.22	VND-009"					
+"PRD-0091	Travel Bluetooth Speaker	Electronics	115.8	182.46	VND-004"					
+"PRD-0092	Series II Push Pins (200-Count)	Office Supplies	13.08	26.4	VND-014"					
+"PRD-0093	Modern Insulated Lunch Bag	Home & Kitchen	13.1	27.7	VND-007"					
+"PRD-0094	Essential Polo Shirt Classic v2	Apparel	47.82	64.63	VND-030"					
+"PRD-0095	Prime First Aid Kit Compact	Sports & Outdoors	63.12	125.02	VND-022"					
+"PRD-0096	Plus Noise Cancelling Headphones	Electronics	56.31	121.43	VND-030"					
+"PRD-0097	Studio Highlighter Set	Office Supplies	12.02	24.89	VND-024"					
+"PRD-0098	Modern Spice Rack Organizer	Home & Kitchen	26.65	45.23	VND-013"					
+"PRD-0099	Ergonomic Zip-Up Fleece Jacket	Apparel	13.51	23.07	VND-013"					
+"PRD-0100	Studio Insulated Cooler Bag	Sports & Outdoors	51.39	87.11	VND-027"					
+"PRD-0101	Everyday Wireless Mouse	Electronics	40.13	68.84	VND-019"					
+"PRD-0102	Apex Push Pins (200-Count)	Office Supplies	12.3	21.22	VND-022"					
+"PRD-0103	Modern Glass Food Storage Containers	Home & Kitchen	38.12	80.66	VND-026"					
+"PRD-0104	Prime Wool Winter Beanie	Apparel	11	19.67	VND-021"					
+"PRD-0105	Lite Stainless Steel Camp Mug	Sports & Outdoors	14.28	30.83	VND-008"					
+"PRD-0106	Classic Smart Plug	Electronics	98.34	145.08	VND-002"					
+"PRD-0107	Basic Dry Erase Markers	Office Supplies	21.98	44.03	VND-015"					
+"PRD-0108	Apex Salad Spinner	Home & Kitchen	45.3	88.81	VND-013"					
+"PRD-0109	Max Flannel Button-Down Shirt	Apparel	20.4	38.92	VND-001"					
+"PRD-0110	Flex Jump Rope Speed	Sports & Outdoors	40.16	60.22	VND-023"					
+"PRD-0111	Advanced USB Microphone	Electronics	13.62	21.27	VND-028"					
+"PRD-0112	Advanced Stapler Heavy Duty	Office Supplies	5.97	10.42	VND-017"					
+"PRD-0113	Studio Colander Stainless Steel	Home & Kitchen	27.21	54.2	VND-015"					
+"PRD-0114	Elite Rain Poncho	Apparel	58.63	100.42	VND-030"					
+"PRD-0115	Advanced First Aid Kit Compact	Sports & Outdoors	76.98	152.58	VND-016"					
+"PRD-0116	Premium Gaming Mousepad	Electronics	92.2	190.29	VND-009"					
+"PRD-0117	Basic Label Maker Tape	Office Supplies	22.5	35.63	VND-003"					
+"PRD-0118	Classic Spice Rack Organizer	Home & Kitchen	24.02	38.95	VND-018"					
+"PRD-0119	Deluxe Denim Jeans Slim Fit	Apparel	14.9	24.97	VND-005"					
+"PRD-0120	Ultra Trekking Poles	Sports & Outdoors	39.36	64.21	VND-015"					
+"PRD-0121	Essential Wi-Fi Extender	Electronics	31.17	53.21	VND-029"					
+"PRD-0122	Core Index Cards (300-Pack)	Office Supplies	2.15	4.51	VND-019"					
+"PRD-0123	Basic Digital Meat Thermometer	Home & Kitchen	5.41	8.92	VND-025"					
+"PRD-0124	Series II Canvas Sneakers	Apparel	37.76	74.55	VND-026"					
+"PRD-0125	Classic Stainless Steel Camp Mug	Sports & Outdoors	45.08	71.32	VND-016"					
+"PRD-0126	Max Wireless Mouse	Electronics	45.65	87.98	VND-013"					
+"PRD-0127	Advanced Binder Clips Assorted	Office Supplies	32.3	70.53	VND-018"					
+"PRD-0128	Max Stainless Steel Water Bottle	Home & Kitchen	46.43	88.85	VND-003"					
+"PRD-0129	Deluxe Thermal Base Layer Top	Apparel	57.14	85.97	VND-009"					
+"PRD-0130	Lite Portable Folding Chair	Sports & Outdoors	23.51	38.27	VND-025"					
+"PRD-0131	Premium Surge Protector	Electronics	92.23	189.73	VND-009"					
+"PRD-0132	Basic Legal Pad (6-Pack)	Office Supplies	2.15	3.89	VND-012"					
+"PRD-0133	Apex Electric Kettle	Home & Kitchen	9.8	21.2	VND-002"					
+"PRD-0134	Classic Cotton Crewneck T-Shirt	Apparel	17.76	24.28	VND-005"					
+"PRD-0135	Deluxe Foam Roller	Sports & Outdoors	43.94	63.59	VND-007"					
+"PRD-0136	Core Gaming Mousepad	Electronics	36.7	61.05	VND-020"					
+"PRD-0137	Elite Push Pins (200-Count)	Office Supplies	25.56	51.4	VND-006"					
+"PRD-0138	Compact Spice Rack Organizer	Home & Kitchen	45.51	97.37	VND-019"					
+"PRD-0139	Max Canvas Sneakers	Apparel	61.55	93.47	VND-019"					
+"PRD-0140	Compact Foam Roller	Sports & Outdoors	61.38	98.6	VND-022"					
+"PRD-0141	Compact Ethernet Cable 25ft	Electronics	97.18	177.94	VND-002"					
+"PRD-0142	Ergonomic Correction Tape	Office Supplies	15.85	26.39	VND-017"					
+"PRD-0143	Pro Cast Iron Skillet	Home & Kitchen	64.47	132.1	VND-004"					
+PRD-0144	Plus Thermal Base Layer Top	Apparel	43.5	89.37	VND-023
+PRD-0145	Series II Camping Lantern LED	Sports & Outdoors	20.74	37.2	VND-021
+PRD-0146	Studio Laptop Stand	Electronics	98.52	178.07	VND-016
+PRD-0147	Series II Scissors 8-Inch	Office Supplies	29.16	54.05	VND-011
+PRD-0148	Ultra Electric Kettle	Home & Kitchen	24.52	42.5	VND-025
+PRD-0149	Travel Cargo Shorts	Apparel	42.01	70.25	VND-001
+PRD-0150	Lite Soccer Ball Size 5	Sports & Outdoors	21.18	32.41	VND-026
+PRD-0151	Lite Laptop Stand	Electronics	39.32	73.01	VND-029
+PRD-0152	Ergonomic Whiteboard Eraser	Office Supplies	1.84	3.97	VND-003
+PRD-0153	Elite Electric Kettle	Home & Kitchen	33.45	60.94	VND-008
+PRD-0154	Apex Flannel Button-Down Shirt	Apparel	48	83.09	VND-001
+PRD-0155	Everyday Dumbbell Pair 10lb	Sports & Outdoors	24.28	47.06	VND-010
+PRD-0156	Plus SD Card 128GB	Electronics	61.01	109.9	VND-014
+PRD-0157	Lite File Storage Box	Office Supplies	13.29	23.07	VND-010
+PRD-0158	Classic Microfiber Dish Towels	Home & Kitchen	13.45	20.36	VND-004
+PRD-0159	Flex Swim Trunks	Apparel	46.72	70.68	VND-024
+PRD-0160	Premium Soccer Ball Size 5	Sports & Outdoors	63.52	138.48	VND-017
+PRD-0161	Everyday Ethernet Cable 25ft	Electronics	117.82	242.44	VND-010
+PRD-0162	Plus Dry Erase Markers	Office Supplies	7.51	10.23	VND-018
+PRD-0163	Premium Chef Knife 8-Inch	Home & Kitchen	8.19	11.44	VND-010
+PRD-0164	Apex Canvas Baseball Cap	Apparel	57.24	101.16	VND-028
+PRD-0165	Travel Yoga Mat 6mm	Sports & Outdoors	29.18	51.27	VND-011
+PRD-0166	Essential Bluetooth Speaker	Electronics	36.28	75.55	VND-004
+PRD-0167	Max Legal Pad (6-Pack)	Office Supplies	17.97	33.07	VND-022
+PRD-0168	Deluxe French Press Coffee Maker	Home & Kitchen	15.44	28.23	VND-010
+PRD-0169	Classic Denim Jeans Slim Fit	Apparel	12.99	25.98	VND-020
+PRD-0170	Studio Stainless Steel Camp Mug	Sports & Outdoors	24.6	44.14	VND-015
+PRD-0171	Everyday Gaming Mousepad	Electronics	104.34	228.66	VND-010
+PRD-0172	Studio Index Cards (300-Pack)	Office Supplies	3.52	7.62	VND-004
+PRD-0173	Apex Glass Food Storage Containers	Home & Kitchen	19.77	37.79	VND-006
+PRD-0174	Heavy-Duty Chino Pants	Apparel	38.57	57.2	VND-014
+PRD-0175	Core Basketball Official Size	Sports & Outdoors	53.32	85.18	VND-008
+PRD-0176	Core Smart Plug	Electronics	39.66	82.52	VND-003
+PRD-0177	Premium Dry Erase Markers	Office Supplies	27.89	52.47	VND-022
+PRD-0178	Series II Glass Food Storage Containers	Home & Kitchen	13.03	20.08	VND-005
+PRD-0179	Deluxe Polo Shirt Classic	Apparel	10.21	15.22	VND-010
+PRD-0180	Elite Stainless Steel Camp Mug	Sports & Outdoors	71.29	152.06	VND-015
+PRD-0181	Advanced HDMI Cable	Electronics	85.13	165.56	VND-009
+PRD-0182	Ergonomic Label Maker Tape	Office Supplies	18.04	25.59	VND-002
+PRD-0183	Elite Salad Spinner	Home & Kitchen	27.56	43.07	VND-003
+PRD-0184	Prime Chino Pants	Apparel	55.32	101.73	VND-001
+PRD-0185	Travel Hydration Backpack	Sports & Outdoors	10.14	20.21	VND-016
+PRD-0186	Apex USB Microphone	Electronics	57.53	91.27	VND-019
+PRD-0187	Apex Copy Paper Ream	Office Supplies	28.78	62.56	VND-016
+PRD-0188	Series II Measuring Cups Set	Home & Kitchen	28.33	54.38	VND-028
+PRD-0189	Lite Wool Winter Beanie	Apparel	30.29	53.65	VND-022
+PRD-0190	Flex Portable Folding Chair	Sports & Outdoors	49.91	86.67	VND-011
+PRD-0191	Lite Laptop Stand v2	Electronics	20.98	42.1	VND-028
+PRD-0192	Pro Label Maker Tape	Office Supplies	23.53	42.62	VND-014
+PRD-0193	Eco French Press Coffee Maker	Home & Kitchen	41.29	77.59	VND-016
+PRD-0194	Flex Cargo Shorts	Apparel	9.05	14.27	VND-005
+PRD-0195	Advanced Bicycle Helmet v2	Sports & Outdoors	75.71	133.4	VND-001
+PRD-0196	Classic Ethernet Cable 25ft	Electronics	87.5	141.24	VND-001
+PRD-0197	Series II File Storage Box	Office Supplies	4.62	10.13	VND-030
+PRD-0198	Advanced Silicone Spatula Set	Home & Kitchen	71.29	135.49	VND-005
+PRD-0199	Core Flannel Button-Down Shirt	Apparel	23.22	45.27	VND-014
+PRD-0200	Basic Soccer Ball Size 5	Sports & Outdoors	26.01	47.3	VND-013
+PRD-0201	Studio Noise Cancelling Headphones	Electronics	64.92	136.16	VND-028
+PRD-0202	Premium Legal Pad (6-Pack)	Office Supplies	27.38	56.85	VND-011
+PRD-0203	Premium Baking Sheet Pan	Home & Kitchen	62.44	99.31	VND-010
+PRD-0204	Travel Dress Socks (5-Pack)	Apparel	64.94	114.7	VND-005
+PRD-0205	Ergonomic Basketball Official Size	Sports & Outdoors	44.78	73.11	VND-025
+PRD-0206	Max External DVD Drive	Electronics	59	95.79	VND-007
+PRD-0207	Travel Dry Erase Markers	Office Supplies	14.33	29.77	VND-014
+PRD-0208	Lite French Press Coffee Maker	Home & Kitchen	57.13	111.37	VND-026
+PRD-0209	Max Canvas Sneakers v2	Apparel	64.32	130.15	VND-021
+PRD-0210	Basic Camping Lantern LED	Sports & Outdoors	82.26	119.88	VND-019
+PRD-0211	Compact LED Desk Lamp	Electronics	105.91	182.62	VND-017
+PRD-0212	Pro Scissors 8-Inch	Office Supplies	25.7	43.65	VND-021
+PRD-0213	Ultra Chef Knife 8-Inch	Home & Kitchen	37.86	82.3	VND-011
+PRD-0214	Core Rain Poncho	Apparel	29.45	41.77	VND-011
+PRD-0215	Max First Aid Kit Compact	Sports & Outdoors	81.42	153.3	VND-029
+PRD-0216	Ergonomic Monitor Arm	Electronics	12.02	16.93	VND-021
+PRD-0217	Classic Desk Organizer v2	Office Supplies	26.52	45.58	VND-004
+PRD-0218	Advanced Silicone Spatula Set v2	Home & Kitchen	16.65	26.72	VND-001
+PRD-0219	Lite Fleece Pullover Hoodie	Apparel	52.97	84.72	VND-012
+PRD-0220	Deluxe Tennis Balls (3-Can)	Sports & Outdoors	26.05	44.29	VND-022
+PRD-0221	Heavy-Duty Bluetooth Speaker	Electronics	27.61	51.58	VND-013
+PRD-0222	Prime Push Pins (200-Count)	Office Supplies	9.57	20.34	VND-005
+PRD-0223	Advanced Electric Kettle	Home & Kitchen	49.65	86.42	VND-022
+PRD-0224	Advanced Cotton Crewneck T-Shirt	Apparel	59.17	113.96	VND-006
+PRD-0225	Advanced Dumbbell Pair 10lb	Sports & Outdoors	80.73	176.76	VND-010
+PRD-0226	Core Wi-Fi Extender	Electronics	36.01	74.49	VND-007
+PRD-0227	Basic 3-Ring Binder 2-Inch	Office Supplies	5.07	8.49	VND-012
+PRD-0228	Everyday Can Opener Manual	Home & Kitchen	74.49	119.25	VND-027
+PRD-0229	Premium Canvas Sneakers	Apparel	6.48	13.51	VND-025
+PRD-0230	Studio Resistance Bands Set	Sports & Outdoors	65.12	134.01	VND-029
+PRD-0231	Flex Smart Plug	Electronics	97.47	181.88	VND-012
+PRD-0232	Apex Dry Erase Markers	Office Supplies	7.87	12.3	VND-025
+PRD-0233	Apex Chef Knife 8-Inch	Home & Kitchen	11.8	22.22	VND-002
+PRD-0234	Advanced Zip-Up Fleece Jacket	Apparel	7.97	13.23	VND-005
+PRD-0235	Everyday Dumbbell Pair 10lb v2	Sports & Outdoors	32.48	55.32	VND-007
+PRD-0236	Ergonomic Webcam 1080p	Electronics	106.16	176.33	VND-017
+PRD-0237	Heavy-Duty Whiteboard Eraser	Office Supplies	10.11	20.74	VND-016
+PRD-0238	Elite Spice Rack Organizer	Home & Kitchen	65.93	134.08	VND-015
+PRD-0239	Deluxe Denim Jeans Slim Fit v2	Apparel	50.49	77.84	VND-022
+PRD-0240	Ergonomic Portable Folding Chair	Sports & Outdoors	35.53	71.84	VND-001
+PRD-0241	Ergonomic Laptop Stand	Electronics	21.84	36.33	VND-024
+PRD-0242	Travel Whiteboard Eraser	Office Supplies	14.26	26.99	VND-012
+PRD-0243	Prime Silicone Spatula Set	Home & Kitchen	21.37	29.3	VND-029
+PRD-0244	Lite Swim Trunks	Apparel	60	92.29	VND-003
+PRD-0245	Core Basketball Official Size v2	Sports & Outdoors	30.57	51.88	VND-005
+PRD-0246	Essential Mechanical Keyboard	Electronics	42.09	74.45	VND-004
+PRD-0247	Ergonomic Dry Erase Markers	Office Supplies	6.04	10.48	VND-022
+PRD-0248	Series II Colander Stainless Steel	Home & Kitchen	46.11	90.73	VND-029
+PRD-0249	Apex Thermal Base Layer Top	Apparel	11.84	20.91	VND-014
+PRD-0250	Essential Hydration Backpack	Sports & Outdoors	60.84	93.37	VND-015
+PRD-0251	Plus Portable SSD 1TB	Electronics	19.13	36.98	VND-018
+PRD-0252	Essential Correction Tape	Office Supplies	14.84	22.43	VND-004
+PRD-0253	Ultra Ceramic Coffee Mug	Home & Kitchen	51.39	97.41	VND-020
+PRD-0254	Essential Cotton Crewneck T-Shirt	Apparel	52.42	81.62	VND-005
+PRD-0255	Eco Carabiner Clips (4-Pack)	Sports & Outdoors	12.35	24.7	VND-007
+PRD-0256	Eco SD Card 128GB	Electronics	99.06	153.35	VND-025
+PRD-0257	Studio Paper Clips (500-Count)	Office Supplies	1.59	3.31	VND-005
+PRD-0258	Ergonomic Chef Knife 8-Inch v2	Home & Kitchen	22.55	33.79	VND-022
+PRD-0259	Deluxe Cotton Crewneck T-Shirt	Apparel	6.88	13.91	VND-008
+PRD-0260	Lite Carabiner Clips (4-Pack)	Sports & Outdoors	8.23	12.97	VND-005
+PRD-0261	Modern Wi-Fi Extender	Electronics	20.73	29.11	VND-015
+PRD-0262	Modern Correction Tape	Office Supplies	21.39	37.09	VND-008
+PRD-0263	Essential Insulated Lunch Bag	Home & Kitchen	55.91	118.67	VND-022
+PRD-0264	Everyday Puffer Vest	Apparel	33.02	71.63	VND-002
+PRD-0265	Max Soccer Ball Size 5	Sports & Outdoors	40.25	58.03	VND-023
+PRD-0266	Ultra Gaming Mousepad	Electronics	108.72	176.54	VND-005
+PRD-0267	Deluxe Legal Pad (6-Pack)	Office Supplies	10.71	20.22	VND-018
+PRD-0268	Max Cast Iron Skillet	Home & Kitchen	74.62	134.39	VND-015
+PRD-0269	Studio Puffer Vest	Apparel	31.38	63.52	VND-004
+PRD-0270	Elite First Aid Kit Compact	Sports & Outdoors	74.51	127.83	VND-029
+PRD-0271	Series II Portable SSD 1TB	Electronics	45.96	79.76	VND-014
+PRD-0272	Lite Stapler Heavy Duty	Office Supplies	15.8	30.26	VND-012
+PRD-0273	Prime Chef Knife 8-Inch	Home & Kitchen	69.61	97.95	VND-027
+PRD-0274	Ultra Denim Jeans Slim Fit	Apparel	31.48	62.42	VND-012
+PRD-0275	Ergonomic Camping Lantern LED	Sports & Outdoors	11.68	25.27	VND-018
+PRD-0276	Prime LED Desk Lamp	Electronics	21.69	35.8	VND-022
+PRD-0277	Elite Copy Paper Ream	Office Supplies	3.22	5.13	VND-010
+PRD-0278	Compact Measuring Cups Set	Home & Kitchen	45.45	69.58	VND-022
+PRD-0279	Classic Flannel Button-Down Shirt	Apparel	55.99	92.25	VND-018
+PRD-0280	Compact Microfiber Camping Towel	Sports & Outdoors	66.48	122.19	VND-026
+PRD-0281	Ergonomic Wi-Fi Extender	Electronics	117.15	239.65	VND-020
+PRD-0282	Pro File Storage Box v2	Office Supplies	21.9	41.81	VND-023
+PRD-0283	Pro Microfiber Dish Towels	Home & Kitchen	17.63	34.33	VND-010
+PRD-0284	Plus Leather Belt	Apparel	6.36	13.29	VND-019
+PRD-0285	Ultra Portable Folding Chair v2	Sports & Outdoors	18.07	34.12	VND-001
+PRD-0286	Elite USB-C Hub	Electronics	67.41	112.56	VND-015
+PRD-0287	Heavy-Duty Highlighter Set	Office Supplies	13.9	27.29	VND-025
+PRD-0288	Studio Can Opener Manual	Home & Kitchen	10.95	15.27	VND-006
+PRD-0289	Essential Rain Poncho	Apparel	45.76	72.36	VND-022
+PRD-0290	Basic Tennis Balls (3-Can)	Sports & Outdoors	54.35	92.51	VND-007
+PRD-0291	Compact USB Microphone	Electronics	46.66	67.39	VND-022
+PRD-0292	Basic Index Cards (300-Pack)	Office Supplies	19.15	30.87	VND-008
+PRD-0293	Studio Digital Meat Thermometer	Home & Kitchen	8.83	13.45	VND-007
+PRD-0294	Flex Canvas Baseball Cap	Apparel	21.08	34.34	VND-001
+PRD-0295	Elite Soccer Ball Size 5	Sports & Outdoors	40.59	59.25	VND-018
+PRD-0296	Modern Portable SSD 1TB	Electronics	70.58	135.36	VND-012
+PRD-0297	Max Legal Pad (6-Pack) v2	Office Supplies	30.37	42.09	VND-001
+PRD-0298	Ultra Ceramic Coffee Mug v2	Home & Kitchen	65.35	120.2	VND-019
+PRD-0299	Core Canvas Sneakers	Apparel	43.77	69.86	VND-013
+PRD-0300	Lite Yoga Mat 6mm	Sports & Outdoors	20.41	43.99	VND-015
+PRD-0301	Ultra Power Bank 20000mAh	Electronics	56.91	81.95	VND-014
+PRD-0302	Max Index Cards (300-Pack)	Office Supplies	19.05	32.13	VND-010
+PRD-0303	Classic Cast Iron Skillet	Home & Kitchen	28.31	42.26	VND-017
+PRD-0304	Modern Athletic Running Socks	Apparel	36.09	76.51	VND-012
+PRD-0305	Elite Microfiber Camping Towel	Sports & Outdoors	81.74	155.19	VND-005
+PRD-0306	Compact Portable SSD 1TB	Electronics	24.4	37.03	VND-020
+PRD-0307	Flex Paper Clips (500-Count)	Office Supplies	26.93	38.08	VND-025
+PRD-0308	Advanced Toaster 2-Slice	Home & Kitchen	57.81	115.38	VND-015
+PRD-0309	Apex Dress Socks (5-Pack)	Apparel	43.48	81.78	VND-028
+PRD-0310	Deluxe Waterproof Dry Bag	Sports & Outdoors	41.3	72.22	VND-021
+PRD-0311	Premium Smart Plug	Electronics	74.24	122.43	VND-003
+PRD-0312	Advanced Desk Organizer	Office Supplies	16.64	23.27	VND-027
+PRD-0313	Ultra Spice Rack Organizer	Home & Kitchen	50.13	109.32	VND-003
+PRD-0314	Studio Rain Poncho	Apparel	35.92	62.62	VND-018
+PRD-0315	Advanced Resistance Bands Set	Sports & Outdoors	77.91	143.04	VND-007
+PRD-0316	Studio LED Desk Lamp	Electronics	61.27	90.57	VND-002
+PRD-0317	Compact Scissors 8-Inch	Office Supplies	28.67	59.11	VND-023
+PRD-0318	Modern Nonstick Frying Pan 10-Inch v2	Home & Kitchen	50.23	69.48	VND-023
+PRD-0319	Advanced Cargo Shorts	Apparel	36.92	68.98	VND-012
+PRD-0320	Everyday Microfiber Camping Towel	Sports & Outdoors	37.22	74.75	VND-022
+PRD-0321	Essential Ethernet Cable 25ft	Electronics	96.39	183.16	VND-003
+PRD-0322	Compact Highlighter Set	Office Supplies	20.19	33.89	VND-009
+PRD-0323	Deluxe Insulated Lunch Bag	Home & Kitchen	28.34	52.3	VND-005
+PRD-0324	Everyday Ankle Boots v2	Apparel	63.09	122.63	VND-013
+PRD-0325	Studio Camping Lantern LED	Sports & Outdoors	62.29	88.58	VND-018
+PRD-0326	Apex Surge Protector	Electronics	96.67	197.32	VND-022
+PRD-0327	Ultra Label Maker Tape	Office Supplies	23.14	39.57	VND-012
+PRD-0328	Plus Stainless Steel Water Bottle	Home & Kitchen	26.62	57.46	VND-011
+PRD-0329	Eco Flannel Button-Down Shirt	Apparel	19.37	28.41	VND-003
+PRD-0330	Compact Bicycle Helmet	Sports & Outdoors	46.6	84.29	VND-024
+PRD-0331	Essential USB Microphone	Electronics	82.14	172.08	VND-020
+PRD-0332	Studio Paper Clips (500-Count) v2	Office Supplies	14.12	21.01	VND-027
+PRD-0333	Heavy-Duty Insulated Lunch Bag	Home & Kitchen	55.48	76.96	VND-012
+PRD-0334	Advanced Chino Pants	Apparel	42.03	83.62	VND-026
+PRD-0335	Classic Basketball Official Size	Sports & Outdoors	48.65	78.47	VND-026
+PRD-0336	Eco Monitor Arm	Electronics	49.2	106.03	VND-015
+PRD-0337	Flex Scissors 8-Inch	Office Supplies	10.94	18.32	VND-017
+PRD-0338	Heavy-Duty Salad Spinner	Home & Kitchen	62.18	126.29	VND-005
+PRD-0339	Essential Polo Shirt Classic v3	Apparel	43.83	91.74	VND-018
+PRD-0340	Core Jump Rope Speed	Sports & Outdoors	72.98	151.32	VND-010
+PRD-0341	Flex USB-C Hub	Electronics	25.95	44.94	VND-017
+PRD-0342	Series II Paper Clips (500-Count)	Office Supplies	4.57	9.71	VND-027
+PRD-0343	Plus Ceramic Coffee Mug	Home & Kitchen	70.13	119.41	VND-013
+PRD-0344	Plus Puffer Vest	Apparel	19.91	43.71	VND-012
+PRD-0345	Pro Foam Roller	Sports & Outdoors	31.86	45.69	VND-023
+PRD-0346	Deluxe LED Desk Lamp	Electronics	23.41	37.31	VND-027
+PRD-0347	Core Tape Dispenser	Office Supplies	29.34	58.53	VND-016
+PRD-0348	Studio Ceramic Coffee Mug	Home & Kitchen	5.37	7.61	VND-009
+PRD-0349	Deluxe Lightweight Windbreaker	Apparel	38.38	75.54	VND-017
+PRD-0350	Compact Tennis Balls (3-Can)	Sports & Outdoors	67.54	104.82	VND-004
+PRD-0351	Classic Mechanical Keyboard	Electronics	55.02	111.41	VND-015
+PRD-0352	Compact Legal Pad (6-Pack)	Office Supplies	29.53	52.41	VND-018
+PRD-0353	Apex Stainless Steel Water Bottle	Home & Kitchen	41.08	63.91	VND-005
+PRD-0354	Series II Zip-Up Fleece Jacket	Apparel	6.09	10.05	VND-019
+PRD-0355	Heavy-Duty Tennis Balls (3-Can) v2	Sports & Outdoors	58.82	83.69	VND-012
+PRD-0356	Modern USB-C Hub	Electronics	68.94	139.15	VND-017
+PRD-0357	Pro File Storage Box v3	Office Supplies	14.58	25.51	VND-021
+PRD-0358	Plus Digital Meat Thermometer v2	Home & Kitchen	22.76	31.04	VND-026
+PRD-0359	Plus Denim Jeans Slim Fit	Apparel	20.23	38.61	VND-004
+PRD-0360	Elite Carabiner Clips (4-Pack)	Sports & Outdoors	66.02	96.61	VND-012
+PRD-0361	Lite External DVD Drive	Electronics	99.11	148.55	VND-025
+PRD-0362	Core Scissors 8-Inch	Office Supplies	17.53	26.38	VND-005
+PRD-0363	Core Nonstick Frying Pan 10-Inch	Home & Kitchen	59.33	103.18	VND-010
+PRD-0364	Essential Lightweight Windbreaker	Apparel	52.68	110.78	VND-011
+PRD-0365	Modern Bicycle Helmet	Sports & Outdoors	38.06	77.76	VND-016
+PRD-0366	Essential Laptop Stand	Electronics	92.37	139.7	VND-012
+PRD-0367	Apex Sticky Notes Cube v2	Office Supplies	12.62	18.37	VND-012
+PRD-0368	Max Salad Spinner	Home & Kitchen	57.03	120.36	VND-013
+PRD-0369	Heavy-Duty Leather Belt	Apparel	35.28	62.55	VND-030
+PRD-0370	Premium Fitness Tracker Band	Sports & Outdoors	69.49	136.76	VND-003
+PRD-0371	Studio Wi-Fi Extender	Electronics	119.45	179.58	VND-010
+PRD-0372	Compact Highlighter Set v2	Office Supplies	4.18	7.99	VND-010
+PRD-0373	Studio Ceramic Coffee Mug v2	Home & Kitchen	55.24	82.4	VND-015
+PRD-0374	Advanced Ankle Boots	Apparel	8.5	17.76	VND-012
+PRD-0375	Series II Stainless Steel Camp Mug	Sports & Outdoors	28.42	62.04	VND-002
+PRD-0376	Prime USB-C Hub	Electronics	79.4	131.71	VND-026
+PRD-0377	Pro Binder Clips Assorted	Office Supplies	6.28	11.72	VND-026
+PRD-0378	Essential Ceramic Coffee Mug	Home & Kitchen	13.84	21.46	VND-021
+PRD-0379	Plus Ankle Boots	Apparel	28.59	52.38	VND-020
+PRD-0380	Prime Camping Lantern LED	Sports & Outdoors	42.09	70.09	VND-015
+PRD-0381	Travel USB-C Hub	Electronics	23.42	38.92	VND-011
+PRD-0382	Classic Whiteboard Eraser	Office Supplies	33.68	46.21	VND-006
+PRD-0383	Modern Toaster 2-Slice	Home & Kitchen	32.09	58.64	VND-009
+PRD-0384	Core Polo Shirt Classic	Apparel	32.33	71.03	VND-010
+PRD-0385	Eco Soccer Ball Size 5	Sports & Outdoors	16.57	34.38	VND-015
+PRD-0386	Core Bluetooth Speaker	Electronics	57.85	82.41	VND-022
+PRD-0387	Prime Highlighter Set	Office Supplies	13.14	18.46	VND-018
+PRD-0388	Everyday Spice Rack Organizer	Home & Kitchen	64.6	126.3	VND-030
+PRD-0389	Plus Wool Winter Beanie v2	Apparel	36.02	52.34	VND-007
+PRD-0390	Classic Camping Lantern LED	Sports & Outdoors	68.65	94.21	VND-018
+PRD-0391	Plus SD Card 128GB v2	Electronics	60.35	131.9	VND-005
+PRD-0392	Ultra Push Pins (200-Count)	Office Supplies	3.7	6.25	VND-023
+PRD-0393	Modern Toaster 2-Slice v2	Home & Kitchen	33.76	57.33	VND-019
+PRD-0394	Deluxe Denim Jeans Slim Fit v3	Apparel	63.37	120.15	VND-015
+PRD-0395	Prime Basketball Official Size	Sports & Outdoors	47.35	69.09	VND-027
+PRD-0396	Apex External DVD Drive	Electronics	73.83	147.85	VND-005
+PRD-0397	Modern Copy Paper Ream	Office Supplies	32.01	44.72	VND-004
+PRD-0398	Deluxe Baking Sheet Pan	Home & Kitchen	26.29	39.11	VND-030
+PRD-0399	Plus Chino Pants	Apparel	61.9	110.87	VND-010
+PRD-0400	Premium Dumbbell Pair 10lb	Sports & Outdoors	22.31	48.25	VND-009
+PRD-0401	Apex Webcam 1080p	Electronics	41.92	75.6	VND-017
+PRD-0402	Travel Binder Clips Assorted	Office Supplies	33.04	48.93	VND-022
+PRD-0403	Elite Insulated Lunch Bag	Home & Kitchen	68.14	111.54	VND-030
+PRD-0404	Essential Dress Socks (5-Pack)	Apparel	54.69	75.15	VND-002
+PRD-0405	Premium Carabiner Clips (4-Pack)	Sports & Outdoors	57.79	115.69	VND-014
+PRD-0406	Apex Ethernet Cable 25ft	Electronics	11.39	23.98	VND-018
+PRD-0407	Apex Desk Organizer	Office Supplies	33.55	59.06	VND-026
+PRD-0408	Everyday Digital Meat Thermometer	Home & Kitchen	36.75	71.12	VND-006
+PRD-0409	Series II Cargo Shorts	Apparel	34.57	52.66	VND-020
+PRD-0410	Lite Camping Lantern LED	Sports & Outdoors	74.2	120.31	VND-028
+PRD-0411	Max Power Bank 20000mAh	Electronics	22.65	37.71	VND-018
+PRD-0412	Lite Stapler Heavy Duty v2	Office Supplies	9.6	13.96	VND-015
+PRD-0413	Deluxe Electric Kettle	Home & Kitchen	11.78	18.81	VND-013
+PRD-0414	Series II Rain Poncho	Apparel	20.65	43.07	VND-006
+PRD-0415	Travel Waterproof Dry Bag	Sports & Outdoors	63.25	95.59	VND-006
+PRD-0416	Modern Monitor Arm	Electronics	60.28	126.42	VND-016
+PRD-0417	Ultra Ballpoint Pens (12-Pack)	Office Supplies	33.17	59.03	VND-008
+PRD-0418	Travel Glass Food Storage Containers	Home & Kitchen	29.7	41.37	VND-016
+PRD-0419	Apex Rain Poncho	Apparel	45.68	72.76	VND-001
+PRD-0420	Series II Jump Rope Speed	Sports & Outdoors	17.45	27.48	VND-012
+PRD-0421	Plus Surge Protector	Electronics	13.07	18.21	VND-018
+PRD-0422	Plus Manila Folders (100-Pack)	Office Supplies	20.03	28.29	VND-017
+PRD-0423	Flex Ceramic Coffee Mug	Home & Kitchen	43.49	89.22	VND-020
+PRD-0424	Compact Rain Poncho	Apparel	13.59	19.46	VND-012
+PRD-0425	Ergonomic Waterproof Dry Bag	Sports & Outdoors	80.24	159.82	VND-007
+PRD-0426	Modern Ethernet Cable 25ft	Electronics	52.96	73.31	VND-002
+PRD-0427	Core Paper Clips (500-Count)	Office Supplies	12.66	22.19	VND-015
+PRD-0428	Studio Chef Knife 8-Inch	Home & Kitchen	67.52	99.17	VND-030
+PRD-0429	Lite Rain Poncho	Apparel	15.59	34.17	VND-024
+PRD-0430	Travel Bicycle Helmet	Sports & Outdoors	33.24	68.28	VND-018
+PRD-0431	Core Monitor Arm	Electronics	71.05	124.6	VND-001
+PRD-0432	Lite Correction Tape	Office Supplies	24.07	52.54	VND-019
+PRD-0433	Elite Spice Rack Organizer v2	Home & Kitchen	66.05	124.5	VND-020
+PRD-0434	Premium Flannel Button-Down Shirt v2	Apparel	63.06	127.1	VND-025
+PRD-0435	Travel Carabiner Clips (4-Pack)	Sports & Outdoors	24.75	34.49	VND-016
+PRD-0436	Modern Bluetooth Speaker	Electronics	78.45	147.23	VND-027
+PRD-0437	Deluxe 3-Ring Binder 2-Inch	Office Supplies	29.03	45.17	VND-019
+PRD-0438	Eco Silicone Spatula Set	Home & Kitchen	6.33	10.23	VND-005
+PRD-0439	Core Thermal Base Layer Top	Apparel	18.03	32.03	VND-020
+PRD-0440	Elite Soccer Ball Size 5 v2	Sports & Outdoors	63.74	124.29	VND-017
+PRD-0441	Ergonomic Noise Cancelling Headphones	Electronics	44.41	84.95	VND-017
+PRD-0442	Lite 3-Ring Binder 2-Inch	Office Supplies	33.55	58.4	VND-018
+PRD-0443	Ergonomic Cast Iron Skillet	Home & Kitchen	29.8	59.78	VND-024
+PRD-0444	Studio Polo Shirt Classic	Apparel	34.57	74.8	VND-009
+PRD-0445	Everyday First Aid Kit Compact	Sports & Outdoors	24.54	53.42	VND-010
+PRD-0446	Core Smart Plug v2	Electronics	31.22	60.86	VND-011
+PRD-0447	Plus Tape Dispenser	Office Supplies	20.28	43.49	VND-024
+PRD-0448	Everyday Microfiber Dish Towels	Home & Kitchen	13.53	26.05	VND-013
+PRD-0449	Plus Canvas Sneakers	Apparel	62.32	126.75	VND-010
+PRD-0450	Everyday Resistance Bands Set	Sports & Outdoors	81.51	115.51	VND-030
+PRD-0451	Apex Gaming Mousepad	Electronics	36.72	64.53	VND-007
+PRD-0452	Premium File Storage Box v2	Office Supplies	32.76	63.61	VND-005
+PRD-0453	Studio Silicone Spatula Set	Home & Kitchen	56.86	88.33	VND-002
+PRD-0454	Classic Puffer Vest	Apparel	43.64	60.86	VND-014
+PRD-0455	Core Waterproof Dry Bag	Sports & Outdoors	43.85	84.59	VND-005
+PRD-0456	Ergonomic Wireless Mouse	Electronics	117.53	174.44	VND-021
+PRD-0457	Basic Tape Dispenser	Office Supplies	23.29	46.41	VND-010
+PRD-0458	Everyday Cast Iron Skillet	Home & Kitchen	50.21	106.53	VND-003
+PRD-0459	Classic Dress Socks (5-Pack)	Apparel	37.57	73.81	VND-030
+PRD-0460	Heavy-Duty Resistance Bands Set	Sports & Outdoors	39.6	81.65	VND-030
+PRD-0461	Max Mechanical Keyboard	Electronics	96.25	145.18	VND-024
+PRD-0462	Essential Desk Organizer	Office Supplies	1.81	3.32	VND-004
+PRD-0463	Everyday Cast Iron Skillet v2	Home & Kitchen	36.8	69.74	VND-017
+PRD-0464	Deluxe Flannel Button-Down Shirt	Apparel	56.21	98.24	VND-007
+PRD-0465	Lite Jump Rope Speed	Sports & Outdoors	19.67	34.23	VND-009
+PRD-0466	Pro Bluetooth Speaker	Electronics	90.5	183	VND-019
+PRD-0467	Heavy-Duty Manila Folders (100-Pack)	Office Supplies	21.97	41.59	VND-013
+PRD-0468	Modern Salad Spinner	Home & Kitchen	27.95	47.26	VND-004
+PRD-0469	Deluxe Wool Winter Beanie	Apparel	34.17	73.31	VND-001
+PRD-0470	Max Hydration Backpack	Sports & Outdoors	25.37	50.5	VND-011
+PRD-0471	Travel Smart Plug	Electronics	88.96	120.96	VND-021
+PRD-0472	Core Correction Tape	Office Supplies	9.42	18.06	VND-015
+PRD-0473	Heavy-Duty Spice Rack Organizer	Home & Kitchen	33.38	59.32	VND-029
+PRD-0474	Core Zip-Up Fleece Jacket	Apparel	12.93	27.52	VND-010
+PRD-0475	Studio Microfiber Camping Towel	Sports & Outdoors	24.23	52.43	VND-016
+PRD-0476	Advanced Webcam 1080p	Electronics	91.75	171.1	VND-014
+PRD-0477	Basic File Storage Box	Office Supplies	26.87	54.59	VND-027
+PRD-0478	Flex Glass Food Storage Containers	Home & Kitchen	22.32	44.45	VND-028
+PRD-0479	Modern Denim Jeans Slim Fit	Apparel	32.36	63.04	VND-003
+PRD-0480	Compact Carabiner Clips (4-Pack)	Sports & Outdoors	11.82	21.46	VND-017
+PRD-0481	Travel Noise Cancelling Headphones	Electronics	68.11	101.47	VND-028
+PRD-0482	Advanced Label Maker Tape	Office Supplies	5.39	8.22	VND-019
+PRD-0483	Ultra Toaster 2-Slice	Home & Kitchen	67.92	117.41	VND-002
+PRD-0484	Deluxe Cargo Shorts	Apparel	36.28	63.06	VND-002
+PRD-0485	Advanced First Aid Kit Compact v2	Sports & Outdoors	59.48	95.88	VND-001
+PRD-0486	Premium Surge Protector v2	Electronics	99.44	197.28	VND-019
+PRD-0487	Essential Legal Pad (6-Pack)	Office Supplies	15.69	30.52	VND-018
+PRD-0488	Ultra French Press Coffee Maker	Home & Kitchen	74.03	129.65	VND-010
+PRD-0489	Heavy-Duty Thermal Base Layer Top	Apparel	51.37	102.79	VND-024
+PRD-0490	Plus Tennis Balls (3-Can)	Sports & Outdoors	84.44	141.45	VND-028
+PRD-0491	Max Surge Protector	Electronics	16.99	36.86	VND-028
+PRD-0492	Deluxe File Storage Box v2	Office Supplies	23.39	38.49	VND-006
+PRD-0493	Max Colander Stainless Steel	Home & Kitchen	42.02	82.72	VND-008
+PRD-0494	Flex Cotton Crewneck T-Shirt	Apparel	7.34	11.77	VND-022
+PRD-0495	Series II First Aid Kit Compact v2	Sports & Outdoors	48.49	99.4	VND-008
+PRD-0496	Plus Gaming Mousepad	Electronics	25.37	38.31	VND-029
+PRD-0497	Essential Stapler Heavy Duty	Office Supplies	28.62	48.84	VND-025
+PRD-0498	Classic Stainless Steel Water Bottle	Home & Kitchen	19.43	27.9	VND-002
+PRD-0499	Studio Cargo Shorts	Apparel	45.65	95.47	VND-008
+PRD-0500	Max Resistance Bands Set	Sports & Outdoors	41.24	74.59	VND-025
