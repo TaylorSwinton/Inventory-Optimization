@@ -1,0 +1,17 @@
+branch_ID,branch_name,region
+BRN-001,Chicago Central Hub,Midwest
+BRN-002,Orlando Fulfillment Center,Southeast
+BRN-003,Los Angeles Pacific Hub,West
+BRN-004,Boston Logistics Hub,northeast
+BRN-005,Dallas Freight & Fulfillment,Southwest
+BRN-006,Atlanta Distribution Center ,Southeast
+BRN-007,Seattle Northwest Depot,West
+BRN-008,Newark Metro Warehouse,Northeast
+BRN-009,Phoenix Desert Hub,
+BRN-010,Minneapolis Regional Warehouse,Midwest
+BRN-011,Charlotte Regional Hub,South East
+BRN-012,Denver Mountain Warehouse,West
+BRN-013,Philadelphia Supply Depot,Northeast
+BRN-014,Houston Gulf Logistics,Southwest
+BRN-015,Columbus Distribution Center,Midwest
+BRN-002,Orlando Fulfillment Center,Southeast
