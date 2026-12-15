@@ -50,3 +50,34 @@ SELECT
 	AVG(CAST(standard_lead_time AS DECIMAL(10,2)))
 		AS average_lead_time
 FROM dbo.Vendors;
+
+-- Importing Branch data
+
+USE Industrial_Distribution;
+GO
+
+BULK INSERT dbo.Branches
+FROM 'C:\Users\taylo\OneDrive\Desktop\Data_Analyst\Projects\Industrial_distribution_SQL_Analysis\Data\CSV_files\Branches.csv'
+WITH (
+	FORMAT = 'CSV',
+	FIRSTROW = 2,
+	FIELDTERMINATOR = ',',
+	FIELDQUOTE = '"',
+	ROWTERMINATOR = '0X0a',
+	CODEPAGE = '65001',
+	CHECK_CONSTRAINTS,
+	TABLOCK
+);
+GO
+-- Validating import of the 15 branches
+SELECT COUNT(*) AS total_branches
+FROM dbo.Branches;
+
+-- Practice query "How many distribution branches operate in each geographic region?"
+SELECT
+	region,
+	COUNT(*) AS branch_count
+FROM dbo.Branches
+GROUP BY region
+ORDER BY branch_count DESC;
+
