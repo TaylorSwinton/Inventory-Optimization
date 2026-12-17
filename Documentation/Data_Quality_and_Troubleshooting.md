@@ -38,4 +38,19 @@ The import script included a defensive IF EXISTS condition designed to prevent r
 - Confirmed that all 500 records were already present and matched the transformed staging dataset through bidirectional EXCEPT comparisons.
 - No additional insertion or data modification was necessary.
 
+## Issue 003: Hidden Carriage Returns in Branch Region Values
+Date: 12/16/2026
+Status: Identified - correction and validation pending
+Affected table: dbo.Branches
+Affected column: region
+
+### Problem: 
+While preparing and validating the Inventory table import process, the Branches table was inspected to determine where the carriage return issue previously identified in the Products table had affected additional datasets.
+
+Although all 15 branch records were successfully imported, validation tests found that all records contained unwanted carriage returns in the region coloumn. This occurance do not trigger an error because the region column is not a primary or foreign key and did not violate the columns defined data type.
+
+### Root Cause:
+The likely cause was the original import procedure, BULK INSERT, used ROWTERMINATOR = '0x0a', which recognizes the line feed character but may leave the preceding carriage return attached to the final column.
+
+### Resolution:
 
