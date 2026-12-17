@@ -81,3 +81,29 @@ FROM dbo.Branches
 GROUP BY region
 ORDER BY branch_count DESC;
 
+-- Importing product data
+
+BULK INSERT dbo.Products
+FROM 'C:\Users\taylo\OneDrive\Desktop\Data_Analyst\Projects\Industrial_distribution_SQL_Analysis\Data\CSV_files\Products.csv'
+WITH (
+	FORMAT = 'CSV',
+	FIRSTROW = 2,
+	FIELDTERMINATOR = ',',
+	FIELDQUOTE = '"',
+	ROWTERMINATOR = '0X0a',
+	CODEPAGE = '65001',
+	CHECK_CONSTRAINTS,
+	TABLOCK
+);
+GO
+
+USE Industrial_Distribution;
+GO
+
+SELECT
+    vendor_ID,
+    vendor_name,
+    LEN(vendor_ID) AS character_length,
+    DATALENGTH(vendor_ID) AS byte_length
+FROM dbo.Vendors
+ORDER BY vendor_ID;
