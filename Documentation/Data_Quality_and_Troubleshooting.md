@@ -53,4 +53,11 @@ Although all 15 branch records were successfully imported, validation tests foun
 The likely cause was the original import procedure, BULK INSERT, used ROWTERMINATOR = '0x0a', which recognizes the line feed character but may leave the preceding carriage return attached to the final column.
 
 ### Resolution:
-
+- Investigated the affected columns within the Branches table
+- Previewed corrected region values using REPLACE(region, CHAR(13), "")
+- Kept the original branch records in a backup branch database
+- Removed unwanted carriage returns from the region values
+- Performed comprehensive post-correction data quality validation
+- Compared corrected records against the transformed backup.
+- Reviewed all 15 individual before and after transformations
+- Evaluated regional branch distributions for future use and any other consistency issues
