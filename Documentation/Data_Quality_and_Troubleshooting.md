@@ -40,7 +40,7 @@ The import script included a defensive IF EXISTS condition designed to prevent r
 
 ## Issue 003: Hidden Carriage Returns in Branch Region Values
 Date: 12/16/2026
-Status: Identified - correction and validation pending
+Status: Resolved
 Affected table: dbo.Branches
 Affected column: region
 
@@ -61,3 +61,26 @@ The likely cause was the original import procedure, BULK INSERT, used ROWTERMINA
 - Compared corrected records against the transformed backup.
 - Reviewed all 15 individual before and after transformations
 - Evaluated regional branch distributions for future use and any other consistency issues
+
+## Issue 004: Inconsistent Region Classifications
+Date: 12/16/2026
+Status: Resolved
+Affected table: dbo.Branches
+Affected column: region
+
+### Problem:
+SQL Server treated two regional classifications as seperate categories when using GROUP BY operations when they were supposed to be the same geographic region.
+
+### Root Cause:
+The inconsiststency originated in the exisiting data set and was present before the carriage return correction. The two branches used South East and Southeast, the inconsistent naming resulted in six regional classifications instead of the intended five. In order to match the existing naming of regions the region Southeast was choosen to represent these branches.
+
+### Resolution:
+- Investigated the existing regional classifications using GROUP BY and COUNT().
+- Identified BRN-011 as the affected record.
+- Developed a conditional transformation using a CASE expression.
+- Preserved the pre-standardization dataset in dbo.Backup_Branches_PreStandardization.
+- Established a controlled UPDATE procedure with transaction management and defensive validation.
+- Verified that BRN-011 contained the standardized value Southeast.
+- Compared the standardized dataset against the pre-standardization backup.
+- Completed comprehensive data quality validation
+- Verified the final regional distribution.
